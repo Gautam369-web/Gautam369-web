@@ -13,18 +13,11 @@
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=D4AF37&center=true&vCenter=true&width=760&height=34&lines=Building+products+that+solve+real+problems.;Currently+building+Uninest+%E2%80%94+Student+Living+Ecosystem+Platform.;Full+Stack+%7C+Next.js+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB.;Oracle+Cloud+Certified+AI+Foundations+Associate+(2026%E2%80%932028).;Multi-OS+Linux+(Kali+%C2%B7+Parrot+%C2%B7+Garuda+%C2%B7+Arch)+%26+Wayland+WMs." alt="Typing SVG" />
   </a>
 
-  <p>
-    <a href="https://gautamdevx.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-gautamdevx.vercel.app-d4af37?style=flat-square&labelColor=0c0c0e&logo=vercel&logoColor=fde68a" alt="Portfolio" /></a>
-    <a href="https://gkkdevx.vercel.app/"><img src="https://img.shields.io/badge/Alt_Site-gkkdevx.vercel.app-a3a3a3?style=flat-square&labelColor=0c0c0e&logo=googlechrome&logoColor=fde68a" alt="Alternate Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/gautam369-web/"><img src="https://img.shields.io/badge/LinkedIn-gautam369--web-d4af37?style=flat-square&labelColor=0c0c0e&logo=linkedin&logoColor=fde68a" alt="LinkedIn" /></a>
-    <a href="https://x.com/GautaMichael"><img src="https://img.shields.io/badge/X-%40GautaMichael-d4af37?style=flat-square&labelColor=0c0c0e&logo=x&logoColor=f5f5f0" alt="X" /></a>
-    <a href="https://www.instagram.com/mmichael369/"><img src="https://img.shields.io/badge/Instagram-%40mmichael369-d4af37?style=flat-square&labelColor=0c0c0e&logo=instagram&logoColor=fde68a" alt="Instagram" /></a>
+  <p align="center">
+    <a href="https://gautamdevx.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/portfolio-light.svg" /><img src="./assets/pills/portfolio-dark.svg" alt="Portfolio" height="30" /></picture></a>&nbsp;&nbsp;<a href="https://gkkdevx.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/gkkdevx-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/gkkdevx-light.svg" /><img src="./assets/pills/gkkdevx-dark.svg" alt="GKKDevX" height="30" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/gautam369-web/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/linkedin-light.svg" /><img src="./assets/pills/linkedin-dark.svg" alt="LinkedIn" height="30" /></picture></a>&nbsp;&nbsp;<a href="https://x.com/GautaMichael"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/x-light.svg" /><img src="./assets/pills/x-dark.svg" alt="X (@GautaMichael)" height="30" /></picture></a>&nbsp;&nbsp;<a href="https://www.instagram.com/mmichael369/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/instagram-light.svg" /><img src="./assets/pills/instagram-dark.svg" alt="Instagram (@mmichael369)" height="30" /></picture></a>
   </p>
-  <p>
-    <img src="https://img.shields.io/badge/Current_Build-Uninest-d4af37?style=flat-square&labelColor=0c0c0e" alt="Uninest" />
-    <img src="https://img.shields.io/badge/OCI_AI_Certified-Dec_2026-d4af37?style=flat-square&labelColor=0c0c0e&logo=oracle&logoColor=d4af37" alt="OCI AI Certified" />
-    <img src="https://img.shields.io/badge/LPU-Punjab%2C_India-9ca3af?style=flat-square&labelColor=0c0c0e" alt="LPU Punjab India" />
-    <img src="https://img.shields.io/badge/Status-Always_Building-fde68a?style=flat-square&labelColor=0c0c0e" alt="Always Building" />
+  <p align="center">
+    <sub>UNINEST · CURRENT BUILD &nbsp;&nbsp;|&nbsp;&nbsp; OCI AI CERTIFIED &nbsp;&nbsp;|&nbsp;&nbsp; LPU · PUNJAB, IN &nbsp;&nbsp;|&nbsp;&nbsp; ALWAYS BUILDING</sub>
   </p>
 </div>
 
