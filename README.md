@@ -103,17 +103,7 @@
   <img src="./assets/divider-gold.svg" width="100%" alt="" />
 </p>
 
-### `05` — Certification
-
-| Credential | Issuer | Validity | Verification |
-| :--- | :--- | :--- | :--- |
-| **OCI Certified AI Foundations Associate** | Oracle Cloud Infrastructure | Dec 2026 – Dec 2028 | `103463832OCI26AICFA` |
-
-<p align="center">
-  <img src="./assets/divider-gold.svg" width="100%" alt="" />
-</p>
-
-### `06` — Tech Arsenal &amp; Environment
+### `05` — Tech Arsenal &amp; Environment
 
 | Category | Stack |
 | :--- | :--- |
@@ -133,7 +123,7 @@
   <img src="./assets/divider-gold.svg" width="100%" alt="" />
 </p>
 
-### `07` — GitHub Telemetry &amp; Streak
+### `06` — GitHub Telemetry &amp; Streak
 
 <div align="center">
   <picture>
