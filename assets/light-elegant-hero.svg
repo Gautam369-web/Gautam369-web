@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Gautam Kumar Kushwaha — Full Stack, AI &amp; Systems (Light)">
+  <defs>
+    <radialGradient id="le-vignette" cx="0.5" cy="0.5" r="0.72">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#e7e1d3" stop-opacity="0.65"/>
+    </radialGradient>
+
+    <radialGradient id="le-aura" cx="0.5" cy="0.45" r="0.38">
+      <stop offset="0" stop-color="#b8891f" stop-opacity="0.11"/>
+      <stop offset="0.6" stop-color="#b8891f" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#faf8f3" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="le-bronze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c99b2a"/>
+      <stop offset="0.48" stop-color="#9e7416"/>
+      <stop offset="1" stop-color="#6b4e0d"/>
+    </linearGradient>
+
+    <linearGradient id="le-gold-h" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9e7416" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#b8891f" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#9e7416" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="le-shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9e7416" stop-opacity="0"/>
+      <stop offset="0.40" stop-color="#9e7416" stop-opacity="0"/>
+      <stop offset="0.50" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="0.60" stop-color="#9e7416" stop-opacity="0"/>
+      <stop offset="1" stop-color="#9e7416" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;1;-1" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2;0" dur="6.5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ivory archival base -->
+  <rect width="1200" height="440" fill="#faf8f3"/>
+  <rect width="1200" height="440" fill="url(#le-aura)"/>
+  <rect width="1200" height="440" fill="url(#le-vignette)"/>
+
+  <!-- Subtle architectural grid ticks -->
+  <g stroke="#9e7416" stroke-opacity="0.10" stroke-width="0.6">
+    <line x1="600" y1="60" x2="600" y2="96"/>
+    <line x1="60" y1="220" x2="110" y2="220"/>
+    <line x1="1090" y1="220" x2="1140" y2="220"/>
+  </g>
+
+  <!-- Bronze double-hairline frame -->
+  <rect x="56" y="56" width="1088" height="328" fill="none" stroke="#9e7416" stroke-width="0.8" opacity="0.72"/>
+  <rect x="62" y="62" width="1076" height="316" fill="none" stroke="#9e7416" stroke-width="0.4" opacity="0.38"/>
+
+  <!-- Corner brackets -->
+  <g stroke="#8c6511" stroke-width="1.2" fill="none" opacity="0.85">
+    <path d="M 56 78 L 56 56 L 78 56"/>
+    <path d="M 1122 56 L 1144 56 L 1144 78"/>
+    <path d="M 1144 362 L 1144 384 L 1122 384"/>
+    <path d="M 78 384 L 56 384 L 56 362"/>
+  </g>
+
+  <!-- Top register -->
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="3.5" fill="#8c6511">
+    <text x="72" y="38">EST. MMXXIII · @GAUTAM369-WEB</text>
+    <text x="1128" y="38" text-anchor="end">OCI AI CERTIFIED · LPU, PUNJAB · IN</text>
+  </g>
+
+  <!-- Monogram -->
+  <text x="600" y="218" text-anchor="middle" font-family="'Playfair Display', 'Bodoni Moda', Georgia, 'Times New Roman', serif" font-size="164" font-weight="500" font-style="italic" letter-spacing="4" fill="url(#le-bronze)">GKK</text>
+  <text x="600" y="218" text-anchor="middle" font-family="'Playfair Display', 'Bodoni Moda', Georgia, 'Times New Roman', serif" font-size="164" font-weight="500" font-style="italic" letter-spacing="4" fill="url(#le-shimmer)">GKK</text>
+
+  <!-- Divider hairline with center diamond -->
+  <line x1="470" y1="246" x2="730" y2="246" stroke="url(#le-gold-h)" stroke-width="0.9"/>
+  <polygon points="600,241 605,246 600,251 595,246" fill="#9e7416" opacity="0.9"/>
+
+  <!-- Full Name -->
+  <text x="600" y="286" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="31" font-weight="400" fill="#17171a" letter-spacing="3.5">Gautam Kumar Kushwaha</text>
+
+  <!-- Role Tagline -->
+  <text x="600" y="315" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#8c6511" letter-spacing="4.8">— FULL STACK · AI &amp; CYBERSECURITY · SYSTEMS —</text>
+
+  <!-- Epigraph -->
+  <text x="600" y="352" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-style="italic" font-size="14.5" fill="#52525b">"I code, I create, and I build real products that endure."</text>
+
+  <!-- Bottom register -->
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#52525b" letter-spacing="3.2">
+    <text x="600" y="413" text-anchor="middle">GAUTAMDEVX.VERCEL.APP  ·  IN/GAUTAM369-WEB  ·  X/@GAUTAMICHAEL  ·  IG/@MMICHAEL369</text>
+  </g>
+</svg>

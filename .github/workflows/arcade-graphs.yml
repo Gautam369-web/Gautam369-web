@@ -1,0 +1,47 @@
+name: Generate Arcade Contribution Graphs (Snake & Pac-Man)
+
+on:
+  schedule:
+    - cron: "23 6 * * *" # daily at 06:23 UTC (11:53 IST)
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/arcade-graphs.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Generate Snake SVGs (light & onyx-gold dark)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/snake.svg?color_snake=#8c6511&color_dots=#e7e1d3,#edd99b,#dfb851,#b8891f,#78560d
+            dist/snake-dark.svg?palette=github-dark&color_snake=#d4af37&color_dots=#161b22,#574618,#8c6f1d,#c49c2c,#fde68a
+
+      - name: Generate Pac-Man Contribution Graph SVGs (light & dark)
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          games: "pacman"
+          player_style: "opportunistic"
+          hide_month_labels: "false"
+
+      - name: Push combined arcade SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: update snake and pacman contribution graphs"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
