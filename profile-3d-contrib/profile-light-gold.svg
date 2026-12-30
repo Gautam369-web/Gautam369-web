@@ -33,6 +33,6 @@
   <text x="640" y="626" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="#17171a">1 day</text>
   <text x="1044" y="611" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#52525b">LESS</text>
   <rect x="1056" y="600" width="18" height="12" rx="2" fill="#e7e1d3" stroke="#8c6511" stroke-opacity="0.25" stroke-width="0.6"/><rect x="1080" y="600" width="18" height="12" rx="2" fill="#edd99b" stroke="#8c6511" stroke-opacity="0.25" stroke-width="0.6"/><rect x="1104" y="600" width="18" height="12" rx="2" fill="#dfb851" stroke="#8c6511" stroke-opacity="0.25" stroke-width="0.6"/><rect x="1128" y="600" width="18" height="12" rx="2" fill="#b8891f" stroke="#8c6511" stroke-opacity="0.25" stroke-width="0.6"/><rect x="1152" y="600" width="18" height="12" rx="2" fill="#78560d" stroke="#8c6511" stroke-opacity="0.25" stroke-width="0.6"/>
-  <text x="1186" y="611" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#52525b">MORE</text>
+  <text x="1186" y="611" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#52525b">MORE</text>
   <text x="1228" y="632" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#52525b">Onyx &amp; Gold Isometric Snapshot · daily auto-update</text>
 </svg>
