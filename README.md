@@ -25,7 +25,41 @@
   <img src="./assets/divider-gold.svg" width="100%" alt="" />
 </p>
 
-### `01` — 3D Contribution Towers
+### `01` — Daily Progress Pulse
+
+> *Live day-by-day engineering velocity, rolling 7-day cadence, streak health, and 2027 year progress — auto-updated **twice daily** via GitHub Actions with zero external secrets.*
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/daily-progress.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/daily-progress-light.svg" />
+    <img src="./assets/daily-progress.svg" alt="Daily Progress Pulse for Gautam369-web" width="98%" />
+  </picture>
+</div>
+
+<br/>
+
+<!-- DAILY-PROGRESS:START -->
+<div align="center"><sub><strong>2027 YEAR PROGRESS:</strong> <code>█░░░░░░░░░░░░░░░</code> <strong>0.3%</strong> (Day 1/365) &nbsp;·&nbsp; <strong>7D:</strong> <code>58</code> (+56.8%) &nbsp;·&nbsp; <strong>30D:</strong> <code>229</code> &nbsp;·&nbsp; <strong>STREAK:</strong> <code>3d</code> (best <code>13d</code>)</sub></div>
+
+| Date | Day | Activity Pulse | Commits | Status |
+| :--- | :--- | :--- | :---: | :--- |
+| **2027-01-01** | Today | `██░░░░░░░░░░░░` | `3` | Active |
+| 2026-12-31 | Thu | `████████░░░░░░` | `13` | Shipped |
+| 2026-12-30 | Wed | `██░░░░░░░░░░░░` | `3` | Active |
+| 2026-12-29 | Tue | `░░░░░░░░░░░░░░` | `0` | Rest / Deep Study |
+| 2026-12-28 | Mon | `█░░░░░░░░░░░░░` | `1` | Active |
+| 2026-12-27 | Sun | `██████████░░░░` | `16` | Heavy Sprint |
+| 2026-12-26 | Sat | `██████████████` | `22` | Heavy Sprint |
+
+<sub>*Auto-updated twice daily from live GitHub contributions · Last sync: `2027-01-01 23:23 IST`*</sub>
+<!-- DAILY-PROGRESS:END -->
+
+<p align="center">
+  <img src="./assets/divider-gold.svg" width="100%" alt="" />
+</p>
+
+### `02` — 3D Contribution Towers
 
 > *Custom **Onyx &amp; Gold** isometric year generated daily via `github-profile-3d-contrib` — tall towers mark active shipping sprints; flat stretches mark deep research &amp; exam weeks.*
 
@@ -41,7 +75,7 @@
   <img src="./assets/divider-gold.svg" width="100%" alt="" />
 </p>
 
-### `02` — Contribution Arcade · Snake &amp; Pac-Man
+### `03` — Contribution Arcade · Snake &amp; Pac-Man
 
 > *Every dot and pellet below is a real commit — regenerated daily in a single unified workflow.*
 
@@ -67,25 +101,34 @@
   <img src="./assets/divider-gold.svg" width="100%" alt="" />
 </p>
 
-### `03` — Activity Pulse &amp; Commit Graph
+### `04` — Activity Pulse &amp; Commit Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gautam369-web&bg_color=0c0c0e&color=a3a3a3&line=d4af37&point=fde68a&area=true&area_color=d4af37&hide_border=true" alt="Activity Graph" width="98%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Gautam369-web&bg_color=0c0c0e&color=a3a3a3&line=d4af37&point=fde68a&area=true&area_color=d4af37&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Gautam369-web&bg_color=faf8f3&color=52525b&line=9e7416&point=6b4e0d&area=true&area_color=c99b2a&hide_border=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gautam369-web&bg_color=0c0c0e&color=a3a3a3&line=d4af37&point=fde68a&area=true&area_color=d4af37&hide_border=true" alt="Activity Graph" width="98%" />
+  </picture>
   <br/><br/>
-  <img src="./metrics.activity.svg" alt="Activity Pulse Metrics" width="98%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics.activity.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./metrics.activity-light.svg" />
+    <img src="./metrics.activity.svg" alt="Activity Pulse Metrics" width="98%" />
+  </picture>
 </div>
 
 <p align="center">
   <img src="./assets/divider-gold.svg" width="100%" alt="" />
 </p>
 
-### `04` — Selected Projects
+### `05` — Selected Projects
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Uninest** *(current build)* | Student Living Ecosystem Platform simplifying campus &amp; off-campus housing around university hubs like LPU — verified PG/hostel discovery, roommate compatibility matching, transparent pricing, and hyperlocal student services. | `Next.js` `MongoDB` `Mongoose` `Tailwind CSS` `React` | *In Development* |
 | **Fix It Fast — The Hostel Quarter** | Hostel maintenance ticketing platform with an interactive **3D campus**, monochrome Obsidian/Frost liquid glass UI, and live complaint tracking across residents, wardens, and staff. | `React` `TypeScript` `Three.js` `Tailwind` `Framer Motion` `Neon Postgres` | [Live](https://fix-it-fast-hostel.vercel.app) · [Repo](https://github.com/Gautam369-web/fix-it-fast-hostel) |
 | **ChatSphere** | Real-time collaboration &amp; messaging platform (web + Android APK releases) featuring Socket.IO messaging, Redis scaling, presence indicators, and JWT auth. *(latest: `apk-v1.0.33-b17`)* | `Next.js 14` `TypeScript` `Socket.IO` `Redis` `Prisma` `PostgreSQL` | [Releases](https://github.com/Gautam369-web/ChatSphere-releases) |
+| **WorkingSpace** *(active study hub)* | Visual full-stack study notes (EN + Hinglish) covering **INT252 ReactJS** &amp; **INT257 Next.js** with Mermaid architecture diagrams, quick tables, and practice apps. | `React` `Next.js` `Mermaid` `Markdown` | [Repo](https://github.com/Gautam369-web/WorkingSpace) |
 | **The Village of Justice** | Cybercrime complaint &amp; FIR assistance portal with accounts, private evidence handling, admin review workflow, status history, and optional Gemini assistance. | `TypeScript` `SQLite` `REST API` `Gemini API` | [Repo](https://github.com/Gautam369-web/Cybercrime-Complaint-FIR-Assistance-Portal) |
 | **Multi-Threaded App Simulator** | Interactive web simulator visualizing threading models, CPU scheduling algorithms, and process synchronization concepts in real time. | `JavaScript` `Concurrency` `OS Concepts` | [Live](https://real-time-multi-threaded-applicatio.vercel.app) · [Repo](https://github.com/Gautam369-web/Real-Time-Multi-threaded-Application-Simulator) |
 | **SolveHub** | AI-assisted, gamified knowledge-sharing platform designed to make technical documentation collaborative and engaging. | `JavaScript` `AI` `Web Platform` | [Repo](https://github.com/Gautam369-web/KnowledgeSharingPlatform-) |
@@ -96,7 +139,7 @@
   <img src="./assets/divider-gold.svg" width="100%" alt="" />
 </p>
 
-### `05` — Tech Arsenal &amp; Environment
+### `06` — Tech Arsenal &amp; Environment
 
 | Category | Stack |
 | :--- | :--- |
@@ -116,7 +159,7 @@
   <img src="./assets/divider-gold.svg" width="100%" alt="" />
 </p>
 
-### `06` — GitHub Telemetry &amp; Streak
+### `07` — GitHub Telemetry &amp; Streak
 
 <div align="center">
   <picture>
@@ -125,7 +168,11 @@
     <img src="./assets/github-stats.svg" alt="Gautam369-web GitHub Stats" width="96%" />
   </picture>
   <br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=Gautam369-web&hide_border=true&background=0C0C0E&ring=D4AF37&fire=FDE68A&currStreakLabel=D4AF37&sideLabels=A3A3A3&currStreakNum=F5F5F0&sideNums=F5F5F0&dates=737373" alt="GitHub Streak" width="66%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Gautam369-web&hide_border=true&background=0C0C0E&ring=D4AF37&fire=FDE68A&currStreakLabel=D4AF37&sideLabels=A3A3A3&currStreakNum=F5F5F0&sideNums=F5F5F0&dates=737373" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Gautam369-web&hide_border=true&background=FAF8F3&ring=9E7416&fire=8C6511&currStreakLabel=8C6511&sideLabels=52525B&currStreakNum=17171A&sideNums=17171A&dates=71717A" />
+    <img src="https://streak-stats.demolab.com/?user=Gautam369-web&hide_border=true&background=0C0C0E&ring=D4AF37&fire=FDE68A&currStreakLabel=D4AF37&sideLabels=A3A3A3&currStreakNum=F5F5F0&sideNums=F5F5F0&dates=737373" alt="GitHub Streak" width="66%" />
+  </picture>
 </div>
 
 <p align="center">
@@ -141,5 +188,5 @@
     <a href="https://www.instagram.com/mmichael369/">Instagram (@mmichael369)</a>
   </sub>
   <br/>
-  <sub><em>LPU, Punjab, India · Building <strong>Uninest</strong> &amp; shipping things worth keeping.</em></sub>
+  <sub><em>LPU, Punjab, India · Building <strong>Uninest</strong> · Daily progress tracked automatically in 2027.</em></sub>
 </div>

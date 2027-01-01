@@ -1,0 +1,56 @@
+name: Update Daily Progress Pulse
+
+on:
+  schedule:
+    - cron: "30 4 * * *" # daily at 04:30 UTC (10:00 IST)
+    - cron: "30 16 * * *" # daily at 16:30 UTC (22:00 IST)
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/daily-progress.yml"
+      - ".github/scripts/generate_daily_progress.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-progress
+  cancel-in-progress: false
+
+jobs:
+  progress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Daily Progress SVGs, Activity Log & README Ledger
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          SKIP_ACTIVITY_SVG: ${{ secrets.METRICS_TOKEN != '' }}
+        run: python3 .github/scripts/generate_daily_progress.py
+
+      - name: Commit & Push updated daily progress
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/daily-progress.svg assets/daily-progress-light.svg README.md
+          if [ -f metrics.activity.svg ]; then git add metrics.activity.svg; fi
+          if [ -f metrics.activity-light.svg ]; then git add metrics.activity-light.svg; fi
+          if git diff --cached --quiet; then
+            echo "No changes to daily progress."
+          else
+            git commit -m "chore: update daily progress pulse"
+            git pull --rebase --autostash origin main
+            git push
+          fi
