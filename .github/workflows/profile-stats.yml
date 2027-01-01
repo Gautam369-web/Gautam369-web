@@ -14,6 +14,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-main-push
+  cancel-in-progress: false
+
 jobs:
   stats:
     runs-on: ubuntu-latest
@@ -41,5 +45,13 @@ jobs:
             echo "No changes to stats SVGs."
           else
             git commit -m "chore: update self-hosted github stats"
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase --autostash origin main
+              if git push; then
+                exit 0
+              fi
+              echo "Push failed (attempt ${attempt}/3); retrying..."
+              sleep 2
+            done
+            exit 1
           fi
