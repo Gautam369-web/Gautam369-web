@@ -48,11 +48,23 @@ git push origin main
 
 ---
 
-## 4. Optional: Upgrade `metrics.activity.svg` to Live `lowlighter/metrics`
+## 4. Optional: Upgrade `metrics.activity.svg` to `lowlighter/metrics`
 
-A clean starter `metrics.activity.svg` is already included so Day 1 has zero broken images. To switch it to daily auto-updating `lowlighter/metrics` (recent activity + repo traffic + lines changed):
+`metrics.activity.svg` and `metrics.activity-light.svg` are now **automatically refreshed twice daily** by `Update Daily Progress Pulse` (`.github/workflows/daily-progress.yml` + `.github/scripts/generate_daily_progress.py`) using the built-in `GITHUB_TOKEN` (zero extra secrets required).
+
+If you ever want to switch `metrics.activity.svg` to `lowlighter/metrics` (with repo traffic + lines changed):
 
 1. Create a classic Personal Access Token at **GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic)** with `repo` (or `public_repo`) and `read:user` scopes.
 2. Open **`Gautam369-web/Gautam369-web` → Settings → Secrets and variables → Actions → New repository secret**.
 3. Name: `METRICS_TOKEN`, Value: your PAT.
-4. Go to **Actions → Activity Pulse Metrics → Run workflow**.
+4. Go to **Actions → Activity Pulse Metrics → Run workflow** (`daily-progress.yml` automatically detects `METRICS_TOKEN` and stops overwriting `metrics.activity*.svg`).
+
+---
+
+## 5. Daily Progress Pulse (Zero-PAT Automation)
+
+`.github/workflows/daily-progress.yml` runs twice daily (`04:30 UTC` / `10:00 IST` and `16:30 UTC` / `22:00 IST`) via `.github/scripts/generate_daily_progress.py` (Python 3.12 stdlib only) and refreshes:
+- `assets/daily-progress.svg` & `assets/daily-progress-light.svg` — Today/7d/Streak/30d KPIs, 30-day gold velocity bar chart, 12-month contribution mix (public/private commits, PRs, repos), and year/consistency/cadence progress bars.
+- `metrics.activity.svg` & `metrics.activity-light.svg` — Live public shipping log (releases, pushes, merged PRs; strictly excludes private repo names).
+- `README.md` rolling 7-day ledger inside `<!-- DAILY-PROGRESS:START -->` … `<!-- DAILY-PROGRESS:END -->`.
+

@@ -211,13 +211,13 @@ def render_svg(stats: dict, theme: str = "dark") -> str:
             f'<text x="{lx + 17}" y="{ly}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" '
             f'font-size="11.5" font-weight="600" fill="{text}">{html.escape(lang)}</text>'
             f'<text x="{lx + 17}" y="{ly + 15}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" '
-            f'font-size="9.5" fill="{muted}">{pct:.1f}% · {count} repos</text>'
+            f'font-size="9.5" fill="{muted}">{pct:.1f}% · {count} {"repo" if count == 1 else "repos"}</text>'
         )
 
     # Corner accents + clean clip path for stacked bar
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 286" width="800" height="286" role="img" aria-label="GitHub Stats for {html.escape(stats['login'])}">
   <defs>
-    <clipPath id="lang-bar-clip">
+    <clipPath id="lang-bar-clip-{theme}">
       <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="6"/>
     </clipPath>
     <linearGradient id="accent-line-{theme}" x1="0" y1="0" x2="1" y2="0">
@@ -249,7 +249,7 @@ def render_svg(stats: dict, theme: str = "dark") -> str:
   <!-- Right column: language share by owned public repos -->
   <text x="416" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2" fill="{muted}">LANGUAGE SHARE (PUBLIC REPOS)</text>
   <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="6" fill="{track}"/>
-  <g clip-path="url(#lang-bar-clip)">
+  <g clip-path="url(#lang-bar-clip-{theme})">
     {''.join(bar_segs)}
   </g>
   {''.join(legend_items)}

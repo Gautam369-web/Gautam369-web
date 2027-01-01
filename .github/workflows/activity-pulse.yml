@@ -26,7 +26,7 @@ jobs:
         run: |
           echo "enabled=${HAS_TOKEN}" >> "$GITHUB_OUTPUT"
           if [ "$HAS_TOKEN" != "true" ]; then
-            echo "::notice title=METRICS_TOKEN not set::Skipping lowlighter/metrics run. Add a GitHub PAT as repository secret METRICS_TOKEN (see SETUP.md) to enable live activity, traffic, and lines metrics."
+            echo "::notice title=METRICS_TOKEN not set::Skipping lowlighter/metrics run. metrics.activity.svg and metrics.activity-light.svg are automatically refreshed daily by daily-progress.yml (zero-PAT). Add METRICS_TOKEN (see SETUP.md) to switch to lowlighter/metrics."
           fi
 
       - name: Generate Activity Pulse SVG
